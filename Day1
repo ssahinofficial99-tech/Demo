@@ -1,0 +1,21 @@
+<chtml>
+    <head>
+        <title>
+            my first doc
+        </title>
+  </head>
+  <body>
+    welcome to webskitters
+    <!--Using Heading tag  for improtance(h1,h2,h3,h4,h5,h6),p tag-->
+    
+    
+    <h3>hello</h3>
+    
+    <h5>hello</h5>
+    <!--formatting tag Bold(b),underline(u),italics(i),superscript(sup),subscript(sub),small(small)
+    useing strong for imptance (strong)-->
+    <p>My name is <i>Sk  Sahin</i>.I Bron in<b>25</b> <sup>th</sup> july 2002.I am pursuing <u>BTECH </u> in ECE.currently ,i joined <strong>html front end developers</strong></p>. 
+   
+  </body>
+
+</html>
